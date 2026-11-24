@@ -1,4 +1,4 @@
-![Logo](src/main/resources/github/CaelumpedionBanner.png)
+![Logo](https://github.com/Kalyptien/Caelumpedion-1.21.1/blob/main/src/main/resources/github/CaelumpedionBanner.png)
 
 Overview
 ===
