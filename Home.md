@@ -30,3 +30,5 @@ A lot of content is missing from Caelumpedion :
 - And more...
 
 So, keep on eye on Modrinth or Github !
+
+![Logo](https://github.com/Kalyptien/Caelumpedion-1.21.1/blob/main/src/main/resources/github/CaelumpedionFooter.png)
